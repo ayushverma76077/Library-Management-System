@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head> 
+  <title>Library System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-bg">
+
+<div class="auth-box glass">
+     <h1> Desgined by Ayush Verma</h1>
+  <h2>📚 Library Management System</h2>
+
+  <!-- LOGIN -->
+  <div id="loginBox">
+    <input id="loginUser" placeholder="Username">
+    <input id="loginPass" type="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p class="link" onclick="showRegister()">New user? Register</p>
+  </div>
+
+  <!-- REGISTER -->
+  <div id="registerBox" class="hide">
+    <input id="regName" placeholder="Full Name">
+    <input id="regRoll" placeholder="Roll Number">
+    <input id="regUser" placeholder="Username">
+    <input id="regPass" type="password" placeholder="Password">
+    <button onclick="register()">Register</button>
+    <p class="link" onclick="showLogin()">Already registered? Login</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

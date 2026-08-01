@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dash-bg">
+
+<div class="sidebar glass">
+  <h2>📘 Library</h2>
+
+  <button class="admin-only" onclick="show('add')">➕ Add Book</button>
+  <button onclick="show('books')">📚 Available Books</button>
+  <button onclick="show('myIssued')">📘 My Issued Books</button>
+  <button class="admin-only" onclick="show('issued')">📄 Issued Records</button>
+  <button onclick="logout()">🚪 Logout</button>
+</div>
+
+<div class="content">
+
+  <!-- ADD BOOK -->
+  <div id="add" class="section glass hide admin-only">
+    <h3>Add Book (Admin)</h3>
+    <input id="bookName" placeholder="Book Name">
+    <input id="author" placeholder="Author Name">
+    <button onclick="addBook()">Add Book</button>
+  </div>
+
+  <!-- AVAILABLE BOOKS -->
+  <div id="books" class="section glass">
+    <h3>Available Books</h3>
+    <div id="booksContainer" class="table"></div>
+  </div>
+
+  <!-- USER ISSUED BOOKS -->
+  <div id="myIssued" class="section glass hide">
+    <h3>My Issued Books</h3>
+    <div id="myIssuedContainer" class="table"></div>
+  </div>
+
+  <!-- ADMIN ISSUED -->
+  <div id="issued" class="section glass hide admin-only">
+    <h3>Issued Books (Admin)</h3>
+    <div id="issuedContainer" class="table"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

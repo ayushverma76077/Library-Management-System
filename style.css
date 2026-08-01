@@ -1,0 +1,105 @@
+*{box-sizing:border-box;font-family:'Segoe UI'}
+body{margin:0}
+
+/* Background */
+.auth-bg,.dash-bg{
+  min-height:100vh;
+  background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+/* Glass effect */
+.glass{
+  background:rgba(255,255,255,.18);
+  backdrop-filter:blur(12px);
+  border-radius:15px;
+  color:#fff;
+  padding:25px;
+}
+
+/* Auth box */
+.auth-box{
+  width:340px;
+  margin:120px auto;
+  text-align:center;
+}
+input{
+  width:100%;
+  padding:12px;
+  margin:8px 0;
+  border-radius:8px;
+  border:none;
+}
+button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(135deg,#00f2fe,#4facfe);
+  font-weight:600;
+  cursor:pointer;
+}
+.link{
+  margin-top:10px;
+  color:#00f2fe;
+  cursor:pointer;
+}
+.hide{display:none}
+
+/* Sidebar */
+.sidebar{
+  width:230px;
+  height:100vh;
+  position:fixed;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.sidebar button:last-child{
+  background:linear-gradient(135deg,#ff4d4d,#ff6a6a);
+  color:#fff;
+}
+
+/* Content */
+.content{
+  margin-left:250px;
+  padding:25px;
+}
+.section{margin-bottom:25px}
+.admin-only{display:none}
+
+/* Table */
+.table-header,.table-row{
+  display:grid;
+  grid-template-columns:2fr 2fr 1fr;
+  padding:14px;
+  align-items:center;
+  border-radius:12px;
+}
+.table-header{
+  background:rgba(0,0,0,.35);
+  font-weight:bold;
+}
+.table-row{
+  background:rgba(255,255,255,.25);
+  margin-top:10px;
+}
+.table-row:hover{
+  background:rgba(255,255,255,.35);
+}
+
+/* Buttons */
+.issue-btn{
+  background:linear-gradient(135deg,#00f2fe,#4facfe);
+  border:none;
+  padding:8px 14px;
+  border-radius:8px;
+  cursor:pointer;
+}
+.action-btn{
+  background:linear-gradient(135deg,#ff4d4d,#ff6a6a);
+  color:#fff;
+  border:none;
+  padding:8px 14px;
+  border-radius:8px;
+  cursor:pointer;
+}
